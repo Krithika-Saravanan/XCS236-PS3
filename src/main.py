@@ -101,6 +101,7 @@ def main(args):
 
         # logger
         best_loss = np.inf
+        best_epoch = None
         train_loss_db = np.zeros(args.n_epochs + 1)
         val_loss_db = np.zeros(args.n_epochs + 1)
 
