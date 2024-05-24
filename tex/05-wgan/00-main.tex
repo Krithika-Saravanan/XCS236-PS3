@@ -56,7 +56,7 @@ single-variable gaussian distribution.
     \textbf{Hint: }Avoid using for loops and try a vectorized approach. For the vectorization, consider if you can get a 
     common term, such that differentiating that term with respect to $x^{(i)}$ gives you the required gradient for that input.
 
-    More specifically, note that use of \texttt{d\_r.sum()}. We are trying to obtain the following matrix of derivatives 
+    We are trying to obtain the following matrix of derivatives 
     (we will then take the norm of each row, for use in the gradient penalty): 
 
     \begin{center}

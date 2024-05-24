@@ -54,7 +54,7 @@ instructions to regenerate this handout with your typeset \LaTeX{} solutions.
     \begin{center}
         $L_{D}(\phi; \theta) = - \E_{\bm{x} \sim p_{\text{data}}(\bm{x})}[\log D_{\phi}(\bm{x})] - \E_{\bm{x} \sim p_{\theta}(\bm{x})}[\log(1-D_{\phi}(\bm{x}))]$ \\ 
         $ = - \int p_{\text{data}}(\bm{x}) \log D_{\phi}(\bm{x})d\bm{x} - \int p_{\theta}(\bm{x}) \log(1-D_{\phi}(\bm{x}))d\bm{x}$ \\
-        $ = - \int p_{\text{data}}(\bm{x}) \log D_{\phi}(\bm{x})d\bm{x} + p_{\theta}(\bm{x}) \log(1-D_{\phi}(\bm{x}))d\bm{x}$ \\
+        $ = - \int \left(p_{\text{data}}(\bm{x}) \log D_{\phi}(\bm{x})d\bm{x} + p_{\theta}(\bm{x}) \log(1-D_{\phi}(\bm{x})) \right)d\bm{x}$ \\
         $ = \int f(D_{\phi}(\bm{x}))d\bm{x}$
     \end{center}
 
