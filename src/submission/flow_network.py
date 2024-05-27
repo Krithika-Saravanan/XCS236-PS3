@@ -133,7 +133,7 @@ class MAF(nn.Module):
         """
         Obtain log-likelihood p(x) through one pass of MADE
         :param x: Input data of size (batch_size, self.input_size)
-        :return: log_prob. This should be a Python scalar.
+        :return: log_prob. This should be a Tensor scalar.
         """
         log_prob = None
         ### START CODE HERE ###
