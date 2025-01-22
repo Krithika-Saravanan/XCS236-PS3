@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+import sys
 import unittest
 import argparse
 from graderUtil import graded, CourseTestRunner, GradedTestCase
