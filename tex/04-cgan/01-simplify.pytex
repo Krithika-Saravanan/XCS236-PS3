@@ -17,9 +17,9 @@ Show that under this simplifying assumption, the optimal discriminator's logits 
 \end{equation}
 
 for some matrix $A$ and vector $\bm{b}$, where $\bm{y}$ is a one-hot vector denoting the class $y$. In this problem, 
-the discriminator's output and logits are related by $D_{\phi}(\bm{x},y) = \sigma(h_{\phi}(\bm{x},y))$. In order to express 
-$\mu_y - \hat{\mu}_y$ in terms of $y$, given that $y$ is a one-hot vector, see if you can write
-$\mu_1 - \hat{\mu}_1$ as a matrix multiplication of $y$ and a matrix whose rows are $\mu_i - \hat{\mu}_i$.
+the discriminator's output and logits are related by $D_{\phi}(\bm{x},\bm{y}) = \sigma(h_{\phi}(\bm{x},\bm{y}))$. In order to express 
+$\mu_y - \hat{\mu}_y$ in terms of $\bm{y}$, given that $\bm{y}$ is a one-hot vector, see if you can write
+$\mu_1 - \hat{\mu}_1$ as a matrix multiplication of $\bm{y}$ and a matrix whose rows are $\mu_i - \hat{\mu}_i$.
 
 \textbf{Hint}: use the result from problem 3b. Along with that hint, try expanding the PDF for the $p$ terms using 
 the fact that they are normal distributions with known parameters.
